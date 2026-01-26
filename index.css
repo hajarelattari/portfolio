@@ -28,7 +28,7 @@ body {
 /* Navigation Section CSS */
 /* ============================================ */
 nav {
-    background: #1a1a2e;
+    background: #947268;
     padding: 1rem 0;
     position: fixed;
     top: 0;
@@ -44,7 +44,7 @@ nav .container {
 }
 
 .logo {
-    color: white;
+    color: #310E10;
     font-size: 1.5rem;
     font-weight: 700;
 }
@@ -56,14 +56,14 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: #310E10;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #00d4ff;
+    color: wheat;
 }
 
 /* ============================================ */
@@ -74,7 +74,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-color:#310E10;
     color: white;
     padding-top: 70px; /* Account for fixed navbar */
 }
@@ -96,14 +96,13 @@ nav a:hover {
     width: 300px;
     height: 300px;
     border-radius: 50%;
-    border: 8px solid white;
     object-fit: cover;
     background: rgba(255, 255, 255, 0.2);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 14px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 30px #310E10;
 }
 
 .hero h1 {
@@ -136,8 +135,8 @@ nav a:hover {
 .btn {
     display: inline-block;
     padding: 1rem 2rem;
-    background: white;
-    color: #667eea;
+    background: #310E10;
+    color: white;
     text-decoration: none;
     border-radius: 50px;
     font-weight: 600;
@@ -146,15 +145,20 @@ nav a:hover {
 
 .btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 25px white;
 }
 
 /* ============================================ */
 /* About Section CSS */
 /* ============================================ */
 .about-section {
+    background-color:#310E10;
     padding: 5rem 0;
 }
+.about-section h2 {
+   color:#e0e0e0;
+}
+
 
 .about-content {
     display: grid;
@@ -165,12 +169,13 @@ nav a:hover {
 
 .about-text h2 {
     font-size: 2rem;
-    color: #1a1a2e;
     margin-bottom: 1.5rem;
+   
 }
 
 .about-text p {
-    font-size: 1.1rem;
+    color: #e0e0e0;
+    font-size: 1.6rem;
     margin-bottom: 1rem;
     line-height: 1.8;
 }
@@ -178,7 +183,7 @@ nav a:hover {
 .about-image {
     width: 100%;
     height: 400px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient #310E10;
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -198,37 +203,47 @@ nav a:hover {
 /* Education Section CSS */
 /* ============================================ */
 .education-section {
+    background-color: #310E10 ;
     padding: 5rem 0;
-    background: #f8f9fa;
+    
 }
-
+.education-section h2{
+    color:white;
+}
 .education-card {
-    background: white;
+    background: #947268;
     padding: 2rem;
-    border-left: 4px solid #667eea;
+    border-left: 4px solid #947268;
     margin-bottom: 2rem;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 10px #947268;
     border-radius: 8px;
 }
 
 .education-card h3 {
-    color: #1a1a2e;
+    color: black;
     margin-bottom: 0.5rem;
 }
 
 .education-card .year {
-    color: #667eea;
+    color: black;
     font-weight: 600;
     margin-bottom: 0.5rem;
 }
-
+.education-card .school {
+    color: black;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
 /* ============================================ */
 /* Skills Section CSS */
 /* ============================================ */
 .skills-section {
     padding: 5rem 0;
+    background-color: #310E10;
 }
-
+.skills-section {
+    color:white;
+}
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -236,14 +251,14 @@ nav a:hover {
 }
 
 .skill-category {
-    background: white;
+    background: #947268;
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
 }
 
 .skill-category h3 {
-    color: #667eea;
+    color: #310E10;
     margin-bottom: 1.5rem;
     font-size: 1.5rem;
 }
@@ -253,6 +268,7 @@ nav a:hover {
 }
 
 .skill-name {
+    color:black;
     display: flex;
     justify-content: space-between;
     margin-bottom: 0.5rem;
@@ -261,14 +277,14 @@ nav a:hover {
 
 .skill-bar {
     height: 8px;
-    background: #e0e0e0;
+    background: black;
     border-radius: 10px;
     overflow: hidden;
 }
 
 .skill-progress {
     height: 100%;
-    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    background: #2e7d32;
     border-radius: 10px;
 }
 
@@ -277,14 +293,14 @@ nav a:hover {
 /* ============================================ */
 .interests {
     padding: 5rem 0;
-    background: #f8f9fa;
+    background:#947268;
 }
 
 h2 {
     font-size: 2.5rem;
     margin-bottom: 3rem;
     text-align: center;
-    color: #1a1a2e;
+    color: #310E10;
     font-weight: 600;
 }
 
@@ -296,17 +312,17 @@ h2 {
 }
 
 .interest-card {
-    background: white;
+    background: #310E10;
     padding: 2rem;
     border-radius: 12px;
     text-align: center;
     transition: transform 0.3s, box-shadow 0.3s;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 10p #310E10;
 }
 
 .interest-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    box-shadow: 0 10px 30px #947268;
 }
 
 .interest-icon {
@@ -315,17 +331,20 @@ h2 {
 }
 
 .interest-card h3 {
-    color: #667eea;
+    color:wheat;
     margin-bottom: 1rem;
     font-weight: 600;
 }
+.interest-card p {
+    color:white;
 
+}
 /* ============================================ */
 /* Stats Section CSS */
 /* ============================================ */
 .stats {
     padding: 5rem 0;
-    background: #1a1a2e;
+    background: #310E10;
     color: white;
 }
 
@@ -338,7 +357,7 @@ h2 {
 
 .stat-item h3 {
     font-size: 3rem;
-    color: #00d4ff;
+    color: #947268;
     margin-bottom: 0.5rem;
 }
 
@@ -352,7 +371,10 @@ h2 {
 /* ============================================ */
 .projects-section {
     padding: 5rem 0;
-    background: #f8f9fa;
+    background: #310E10;
+}
+.projects-section h2 {
+ color:white;
 }
 
 .filter-buttons {
@@ -365,9 +387,9 @@ h2 {
 
 .filter-btn {
     padding: 0.7rem 1.5rem;
-    background: white;
-    border: 2px solid #667eea;
-    color: #667eea;
+    background: #947268;
+    border: 2px solid #947268;
+    color: black;
     border-radius: 50px;
     cursor: pointer;
     font-weight: 500;
@@ -377,8 +399,8 @@ h2 {
 
 .filter-btn:hover,
 .filter-btn.active {
-    background: #667eea;
-    color: white;
+    background: #310E10;
+    color: wheat;
 }
 
 .projects-grid {
@@ -388,10 +410,10 @@ h2 {
 }
 
 .project-card {
-    background: white;
+    background: #947268;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 10px wheat;
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -403,11 +425,11 @@ h2 {
 .project-image {
     width: 100%;
     height: 200px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #310E10;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: #947268;
     font-size: 3rem;
 }
 
@@ -425,7 +447,7 @@ h2 {
     display: inline-block;
     padding: 0.3rem 0.8rem;
     background: #e8eaf6;
-    color: #667eea;
+    color: black;
     border-radius: 20px;
     font-size: 0.85rem;
     font-weight: 500;
@@ -433,7 +455,7 @@ h2 {
 }
 
 .project-content p {
-    color: #666;
+    color: black;
     margin-bottom: 1rem;
     line-height: 1.6;
 }
@@ -443,14 +465,15 @@ h2 {
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-bottom: 1rem;
+    
 }
 
 .tech-tag {
     padding: 0.3rem 0.8rem;
-    background: #f0f0f0;
+    background-color:#310E10;
     border-radius: 5px;
     font-size: 0.85rem;
-    color: #555;
+    color: wheat;
 }
 
 .project-links {
@@ -491,8 +514,11 @@ h2 {
 /* ============================================ */
 .contact-section {
     padding: 5rem 0;
+    background-color: #310E10;
 }
-
+.contact-section h2 {
+    color:white;
+}
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -500,7 +526,7 @@ h2 {
 }
 
 .contact-info {
-    background: #f8f9fa;
+    background: #947268;
     padding: 2rem;
     border-radius: 12px;
 }
@@ -525,17 +551,17 @@ h2 {
 }
 
 .info-content h3 {
-    color: #667eea;
+    color: black;
     margin-bottom: 0.3rem;
     font-size: 1.1rem;
 }
 
 .info-content p {
-    color: #666;
+    color: black;
 }
 
 .info-content a {
-    color: #667eea;
+    color: black;
     text-decoration: none;
 }
 
@@ -552,7 +578,7 @@ h2 {
 .social-link {
     width: 50px;
     height: 50px;
-    background: #667eea;
+    background: wheat;
     color: white;
     display: flex;
     align-items: center;
@@ -564,12 +590,12 @@ h2 {
 }
 
 .social-link:hover {
-    background: #5568d3;
+    background: #310E10;
     transform: translateY(-5px);
 }
 
 .contact-form {
-    background: white;
+    background: #947268;
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -589,7 +615,7 @@ h2 {
 .form-group label {
     display: block;
     margin-bottom: 0.5rem;
-    color: #333;
+    color: black;
     font-weight: 500;
 }
 
@@ -650,7 +676,7 @@ h2 {
 }
 
 .availability {
-    background: #e8f5e9;
+    background: #310E10;
     padding: 1.5rem;
     border-radius: 8px;
     text-align: center;
@@ -663,14 +689,14 @@ h2 {
 }
 
 .availability p {
-    color: #555;
+    color: wheat;
 }
 
 /* ============================================ */
 /* Footer Section CSS */
 /* ============================================ */
 footer {
-    background: #0f0f1e;
+    background: #310E10;
     color: white;
     text-align: center;
     padding: 2rem 0;
